@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Giảng Tương Tác: IELTS Speaking - Free Time</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .lesson-container {
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem;
+            width: 100%;
+            max-width: 900px;
+            margin-top: 20px;
+        }
+        .slide-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        .slide-content {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #4a5568;
+            margin-bottom: 1.5rem;
+        }
+        .interactive-section {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            margin-top: 1.5rem;
+            line-height: 1.8;
+        }
+        .option-label {
+            display: block;
+            background-color: #edf2f7;
+            padding: 0.8rem 1.25rem;
+            margin-bottom: 0.75rem;
+            border-radius: 0.75rem;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+            font-size: 1rem;
+            color: #4a5568;
+            border: 1px solid #e2e8f0;
+        }
+        .option-label:hover {
+            background-color: #e2e8f0;
+            transform: translateY(-2px);
+        }
+        .option-input:checked + .option-label {
+            background-color: #63b3ed;
+            color: white;
+            border-color: #4299e1;
+            box-shadow: 0 4px 6px rgba(66, 153, 225, 0.3);
+        }
+        .option-input {
+            display: none;
+        }
+        .button {
+            padding: 0.8rem 1.5rem;
+            border-radius: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .button:hover:enabled {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        .button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+        .quiz-check-button {
+            background-color: #dc2626;
+            color: white;
+        }
+        .quiz-check-button:hover:enabled {
+            background-color: #b91c1c;
+        }
+        .lesson-nav-button {
+            background-color: #48bb78;
+            color: white;
+        }
+        .lesson-nav-button:hover:enabled {
+            background-color: #38a169;
+        }
+        .feedback-message {
+            margin-top: 1rem;
+            padding: 0.8rem;
+            border-radius: 0.75rem;
+            font-weight: 600;
+            text-align: center;
+            font-size: 1rem;
+        }
+        .feedback-correct {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .feedback-incorrect {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        .final-message {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #2d3748;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .restart-button {
+            background-color: #f6ad55;
+            color: white;
+            margin-top: 1rem;
+        }
+        .restart-button:hover:enabled {
+            background-color: #ed8936;
+        }
+    </style>
+</head>
+<body>
+    <div class="lesson-container">
+        <h1 class="text-3xl font-extrabold text-center text-gray-800 mb-6">Bài Giảng Tương Tác: IELTS Speaking - Free Time</h1>
+
+        <div id="lesson-slides">
+            <div id="slide-0" class="lesson-slide">
+                <h2 class="slide-title">Slide 1: Giới thiệu chủ đề "Free Time"</h2>
+                <p class="slide-content">Chào mừng bạn đến với bài giảng về chủ đề **Free Time** (Thời gian rảnh) trong IELTS Speaking. Đây là một chủ đề rất quen thuộc nhưng lại có thể giúp bạn thể hiện vốn từ vựng và ngữ pháp đa dạng.</p>
+                <p class="slide-content">Chúng ta sẽ cùng học cách trả lời hiệu quả cho cả 3 phần của bài thi.</p>
+            </div>
+
+            <div id="slide-1" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 2: Từ vựng cốt lõi</h2>
+                <p class="slide-content">Một số từ vựng và cụm từ hữu ích để miêu tả sở thích và các hoạt động thời gian rảnh:</p>
+                <ul class="list-disc list-inside slide-content">
+                    <li>`hobby / pastime / leisure activity`: sở thích, hoạt động giải trí</li>
+                    <li>`pursue a passion`: theo đuổi đam mê</li>
+                    <li>`recharge one's batteries`: nạp lại năng lượng</li>
+                    <li>`kill time`: giết thời gian</li>
+                    <li>`a big fan of...`: một fan hâm mộ lớn của...</li>
+                    <li>`to be into something`: rất thích một cái gì đó</li>
+                </ul>
+            </div>
+
+            <div id="slide-2" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 3: Luyện tập Từ vựng</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Chọn từ/cụm từ đúng để miêu tả "nạp lại năng lượng".</p>
+                    <div id="quiz-1-options" class="mb-4">
+                        <input type="radio" name="quiz1" id="q1o1" value="A" class="option-input"><label for="q1o1" class="option-label">A. pursue a passion</label>
+                        <input type="radio" name="quiz1" id="q1o2" value="B" class="option-input"><label for="q1o2" class="option-label">B. recharge one's batteries</label>
+                        <input type="radio" name="quiz1" id="q1o3" value="C" class="option-input"><label for="q1o3" class="option-label">C. kill time</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="1" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-1"></div>
+                </div>
+            </div>
+
+            <div id="slide-3" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 4: Chiến lược Speaking Part 1</h2>
+                <p class="slide-content">**Nguyên tắc vàng:** Trả lời trực tiếp (**Answer**) + Giải thích (**Reason**) + Ví dụ/chi tiết (**Example**).</p>
+                <p class="slide-content">**Câu hỏi:** "What do you do in your free time?"</p>
+                <p class="slide-content">**Câu trả lời mẫu:** `I am a big fan of reading. (Answer) I think it's a great way to learn new things and unwind after a long day. (Reason) For example, I read a lot of science fiction books, which really helps me to relax.`</p>
+            </div>
+
+            <div id="slide-4" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 5: Luyện tập Part 1</h2>
+                <p class="slide-content">**Câu hỏi:** "Is it important to have hobbies?"</p>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu trả lời nào thể hiện chiến lược "Answer-Reason-Example" tốt nhất?</p>
+                    <div id="quiz-2-options" class="mb-4">
+                        <input type="radio" name="quiz2" id="q2o1" value="A" class="option-input"><label for="q2o1" class="option-label">A. Yes, it is very important to have hobbies.</label>
+                        <input type="radio" name="quiz2" id="q2o2" value="B" class="option-input"><label for="q2o2" class="option-label">B. Yes, I believe it is crucial. Hobbies provide an outlet for stress and can help you develop new skills. For instance, my passion for playing the guitar has taught me a lot about patience and discipline.</label>
+                        <input type="radio" name="quiz2" id="q2o3" value="C" class="option-input"><label for="q2o3" class="option-label">C. Hobbies are good for your health.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="2" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-2"></div>
+                </div>
+            </div>
+            
+            <div id="slide-5" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 6: Chiến lược Speaking Part 2</h2>
+                <p class="slide-content">**Mục tiêu:** Nói một mạch trong 1-2 phút. </p>
+                <p class="slide-content">**Sử dụng 1 phút chuẩn bị:** Phác thảo ý tưởng dưới dạng từ khóa. Mở rộng từng ý bằng cách tự hỏi "ai?", "cái gì?", "ở đâu?", "khi nào?", "tại sao?".</p>
+            </div>
+
+            <div id="slide-6" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 7: Luyện tập Part 2</h2>
+                <p class="slide-content">**Đề bài:** Describe a hobby or interest that you enjoy.</p>
+                <p class="slide-content">Bạn nên làm gì trong 1 phút chuẩn bị?</p>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <div id="quiz-3-options" class="mb-4">
+                        <input type="radio" name="quiz3" id="q3o1" value="A" class="option-input"><label for="q3o1" class="option-label">A. Ghi ra từ khóa: "My hobby - painting - started when I was a child - helps me relax - makes me happy."</label>
+                        <input type="radio" name="quiz3" id="q3o2" value="B" class="option-input"><label for="q3o2" class="option-label">B. Viết một bài văn hoàn chỉnh.</label>
+                        <input type="radio" name="quiz3" id="q3o3" value="C" class="option-input"><label for="q3o3" class="option-label">C. Chỉ nghĩ trong đầu mà không ghi chú gì.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="3" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-3"></div>
+                </div>
+            </div>
+
+            <div id="slide-7" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 8: Cấu trúc trả lời Part 2</h2>
+                <p class="slide-content">Hãy sử dụng các từ nối thời gian và từ nối ý tưởng để câu chuyện của bạn mạch lạc hơn:</p>
+                <ul class="list-disc list-inside slide-content">
+                    <li>`I’d like to talk about...` (Mở đầu)</li>
+                    <li>`I started doing this...`</li>
+                    <li>`The reason I enjoy it is that...`</li>
+                    <li>`Another thing is...`</li>
+                    <li>`I believe that it will continue to be a part of my life.` (Kết thúc)</li>
+                </ul>
+            </div>
+
+            <div id="slide-8" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 9: Luyện tập Part 2</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Chọn từ nối phù hợp nhất để nối hai câu sau.</p>
+                    <p class="mb-2">"I started playing the guitar in high school. I joined a club at school."</p>
+                    <div id="quiz-4-options" class="mb-4">
+                        <input type="radio" name="quiz4" id="q4o1" value="A" class="option-input"><label for="q4o1" class="option-label">A. At the same time</label>
+                        <input type="radio" name="quiz4" id="q4o2" value="B" class="option-input"><label for="q4o2" class="option-label">B. After that</label>
+                        <input type="radio" name="quiz4" id="q4o3" value="C" class="option-input"><label for="q4o3" class="option-label">C. However</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="4" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-4"></div>
+                </div>
+            </div>
+            
+            <div id="slide-9" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 10: Chiến lược Speaking Part 3</h2>
+                <p class="slide-content">**Mục tiêu:** Thảo luận, phân tích và đưa ra ý kiến cá nhân. </p>
+                <p class="slide-content">**Cấu trúc:** Trả lời trực tiếp + Giải thích + So sánh/Đối chiếu + Kết luận.</p>
+            </div>
+
+            <div id="slide-10" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 11: Luyện tập Part 3</h2>
+                <p class="slide-content">**Câu hỏi:** "Do you think hobbies are important for children?"</p>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu trả lời nào thể hiện một quan điểm sâu sắc hơn?</p>
+                    <div id="quiz-5-options" class="mb-4">
+                        <input type="radio" name="quiz5" id="q5o1" value="A" class="option-input"><label for="q5o1" class="option-label">A. Yes, hobbies are important for children.</label>
+                        <input type="radio" name="quiz5" id="q5o2" value="B" class="option-input"><label for="q5o2" class="option-label">B. Yes, I believe they are absolutely essential. Hobbies help children develop social skills, manage their time effectively, and discover their passions outside of school. This can lead to a more balanced and fulfilling life in the long run.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="5" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-5"></div>
+                </div>
+            </div>
+
+            <div id="slide-11" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 12: Lỗi thường gặp Part 3</h2>
+                <p class="slide-content">Hãy tránh các lỗi sau:</p>
+                <ul class="list-disc list-inside slide-content">
+                    <li>**Trả lời quá ngắn:** Part 3 yêu cầu câu trả lời dài và chi tiết.</li>
+                    <li>**Chỉ đưa ra một mặt của vấn đề:** Hãy thể hiện khả năng thảo luận, xem xét cả ưu và nhược điểm.</li>
+                    <li>**Sử dụng từ vựng đơn giản:** Dùng từ vựng và cấu trúc ngữ pháp nâng cao để thể hiện trình độ.</li>
+                </ul>
+            </div>
+            
+            <div id="slide-12" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 13: Cấu trúc câu nâng cao</h2>
+                <p class="slide-content">Sử dụng các cấu trúc này để đạt điểm ngữ pháp cao:</p>
+                <ul class="list-disc list-inside slide-content">
+                    <li>**Câu phức:** `While/Whereas a hobby is...`, `which helps me...`</li>
+                    <li>**Giả định:** `If I had more time, I would...`</li>
+                    <li>**Mệnh đề danh từ:** `What I find most enjoyable is...`</li>
+                </ul>
+            </div>
+
+            <div id="slide-13" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 14: Luyện tập</h2>
+                <p class="slide-content">**Câu hỏi:** "Why do you think some people don't have a hobby?"</p>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu trả lời nào sử dụng cấu trúc câu tốt nhất?</p>
+                    <div id="quiz-6-options" class="mb-4">
+                        <input type="radio" name="quiz6" id="q6o1" value="A" class="option-input"><label for="q6o1" class="option-label">A. I think some people do not have a hobby because they are busy with work.</label>
+                        <input type="radio" name="quiz6" id="q6o2" value="B" class="option-input"><label for="q6o2" class="option-label">B. I believe the main reason is a lack of time. In today's fast-paced world, many individuals are so consumed by their jobs and family responsibilities that they simply don't have the luxury of spare time, which is essential for pursuing a hobby.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="6" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-6"></div>
+                </div>
+            </div>
+            
+            <div id="slide-14" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 15: Luyện tập tổng hợp</h2>
+                <p class="slide-content">**Câu hỏi:** "Do you prefer to spend your free time alone or with friends?"</p>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu trả lời nào có nhiều chi tiết hơn?</p>
+                    <div id="quiz-7-options" class="mb-4">
+                        <input type="radio" name="quiz7" id="q7o1" value="A" class="option-input"><label for="q7o1" class="option-label">A. I like to spend time with my friends, but spending time alone is also good sometimes.</label>
+                        <input type="radio" name="quiz7" id="q7o2" value="B" class="option-input"><label for="q7o2" class="option-label">B. I prefer to spend my free time with friends. I think it's a great way to socialize and create new memories. For example, we often go to a cafe or watch a movie together. However, I also think it's important to have some alone time to read a book and recharge my batteries.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="7" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-7"></div>
+                </div>
+            </div>
+
+            <div id="slide-15" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 16: Luyện tập tổng hợp</h2>
+                <p class="slide-content">**Câu hỏi:** "Have your hobbies changed since you were a child?"</p>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu trả lời nào có từ vựng tốt hơn?</p>
+                    <div id="quiz-8-options" class="mb-4">
+                        <input type="radio" name="quiz8" id="q8o1" value="A" class="option-input"><label for="q8o1" class="option-label">A. Yes, my hobbies are different now. When I was a child, I played games, but now I read books.</label>
+                        <input type="radio" name="quiz8" id="q8o2" value="B" class="option-input"><label for="q8o2" class="option-label">B. Yes, my hobbies have definitely evolved. When I was a child, my main pastime was playing video games. Now, I have a strong passion for reading historical fiction, which I find to be both educational and a great way to escape from the daily grind.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="8" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-8"></div>
+                </div>
+            </div>
+
+            <div id="slide-16" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 17: Luyện tập tổng hợp</h2>
+                <p class="slide-content">**Câu hỏi:** "Do you think people today have more free time than in the past?"</p>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu trả lời nào thể hiện quan điểm sâu sắc hơn?</p>
+                    <div id="quiz-9-options" class="mb-4">
+                        <input type="radio" name="quiz9" id="q9o1" value="A" class="option-input"><label for="q9o1" class="option-label">A. No, I think people now are busier than in the past because they have more work to do.</label>
+                        <input type="radio" name="quiz9" id="q9o2" value="B" class="option-input"><label for="q9o2" class="option-label">B. That's an interesting question. On the one hand, technology has made many tasks more efficient, which should theoretically give us more free time. However, it seems to me that people are now more connected to their jobs than ever before, which has blurred the line between work and leisure. Therefore, while we may have more time, the quality of our free time has perhaps diminished.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="9" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-9"></div>
+                </div>
+            </div>
+            
+            <div id="slide-17" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 18: Luyện tập tổng hợp</h2>
+                <p class="slide-content">**Câu hỏi:** "What is the most popular free time activity in your country?"</p>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu trả lời nào toàn diện hơn?</p>
+                    <div id="quiz-10-options" class="mb-4">
+                        <input type="radio" name="quiz10" id="q10o1" value="A" class="option-input"><label for="q10o1" class="option-label">A. I think watching TV is the most popular free time activity in my country.</label>
+                        <input type="radio" name="quiz10" id="q10o2" value="B" class="option-input"><label for="q10o2" class="option-label">B. I would say that watching TV and using social media are the most popular free time activities. Most people, especially young people, spend a lot of their leisure time scrolling through social media feeds or watching series and movies at home. I think this is because it is a very convenient way to relax and be entertained after a busy day.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="10" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-10"></div>
+                </div>
+            </div>
+
+            <div id="slide-18" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 19: Tổng kết</h2>
+                <p class="slide-content">Chúc mừng bạn đã hoàn thành bài giảng! Hãy nhớ các điểm chính:</p>
+                <ul class="list-disc list-inside slide-content">
+                    <li>**Part 1:** Trả lời ngắn nhưng đầy đủ (Answer-Reason-Example).</li>
+                    <li>**Part 2:** Lập dàn ý bằng từ khóa trong 1 phút chuẩn bị, kể chuyện trong 2 phút.</li>
+                    <li>**Part 3:** Mở rộng câu trả lời, sử dụng từ vựng nâng cao và các cấu trúc câu phức.</li>
+                </ul>
+            </div>
+
+            <div id="slide-19" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 20: Kết thúc</h2>
+                <p class="final-message">🎉 Chúc mừng! Bạn đã hoàn thành bài giảng về IELTS Speaking - Free Time.</p>
+                <button id="restart-lesson-button" class="button restart-button w-full mt-8">Học Lại Bài Giảng</button>
+            </div>
+        </div>
+
+        <div class="flex justify-between items-center mt-8">
+            <button id="prev-slide-button" class="button lesson-nav-button" disabled>Slide Trước</button>
+            <span id="slide-indicator" class="text-lg font-semibold text-gray-700">Slide 1 / 20</span>
+            <button id="next-slide-button" class="button lesson-nav-button">Slide Tiếp Theo</button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.lesson-slide');
+        const prevButton = document.getElementById('prev-slide-button');
+        const nextButton = document.getElementById('next-slide-button');
+        const slideIndicator = document.getElementById('slide-indicator');
+        const restartLessonButton = document.getElementById('restart-lesson-button');
+        const totalLessonSlides = slides.length - 1;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.add('hidden');
+                if (i === index) {
+                    slide.classList.remove('hidden');
+                }
+            });
+
+            prevButton.disabled = (index === 0);
+            
+            if (index < totalLessonSlides) {
+                nextButton.classList.remove('hidden');
+            } else {
+                nextButton.classList.add('hidden');
+            }
+
+            if (index < totalLessonSlides) {
+                slideIndicator.textContent = `Slide ${index + 1} / ${totalLessonSlides}`;
+            } else {
+                slideIndicator.textContent = `Hoàn thành!`;
+            }
+        }
+
+        prevButton.addEventListener('click', () => {
+            if (currentSlideIndex > 0) {
+                currentSlideIndex--;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        nextButton.addEventListener('click', () => {
+            if (currentSlideIndex < totalLessonSlides) {
+                currentSlideIndex++;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        restartLessonButton.addEventListener('click', () => {
+            currentSlideIndex = 0;
+            showSlide(currentSlideIndex);
+            document.querySelectorAll('.interactive-section input').forEach(input => {
+                input.disabled = false;
+                input.checked = false;
+            });
+            document.querySelectorAll('.feedback-message').forEach(feedback => {
+                feedback.classList.add('hidden');
+                feedback.textContent = '';
+                feedback.classList.remove('feedback-correct', 'feedback-incorrect');
+            });
+            document.querySelectorAll('.quiz-check-button').forEach(button => {
+                button.disabled = true;
+                button.classList.remove('hidden');
+            });
+        });
+
+        document.querySelectorAll('.quiz-check-button').forEach(button => {
+            button.addEventListener('click', (e) => {
+                const quizId = e.target.dataset.quizId;
+                const correctAnswer = e.target.dataset.answer;
+                const feedbackDiv = document.getElementById(`feedback-${quizId}`);
+                const selectedOption = document.querySelector(`input[name="quiz${quizId}"]:checked`);
+                
+                feedbackDiv.classList.remove('hidden', 'feedback-correct', 'feedback-incorrect');
+                
+                if (selectedOption && selectedOption.value === correctAnswer) {
+                    feedbackDiv.classList.add('feedback-correct');
+                    feedbackDiv.textContent = 'Chính xác! 🎉';
+                    
+                    e.target.disabled = true;
+                    setTimeout(() => {
+                        currentSlideIndex++;
+                        showSlide(currentSlideIndex);
+                    }, 1500);
+                } else {
+                    feedbackDiv.classList.add('feedback-incorrect');
+                    feedbackDiv.textContent = 'Chưa đúng, hãy thử lại!';
+                }
+            });
+        });
+
+        document.querySelectorAll('.interactive-section input[type="radio"]').forEach(input => {
+            input.addEventListener('change', (e) => {
+                const quizId = e.target.name.replace('quiz', '');
+                const checkButton = document.querySelector(`.quiz-check-button[data-quiz-id="${quizId}"]`);
+                if (checkButton) {
+                    checkButton.disabled = false;
+                }
+            });
+        });
+
+        document.querySelectorAll('.quiz-check-button').forEach(button => {
+            button.disabled = true;
+        });
+
+        showSlide(currentSlideIndex);
+    </script>
+</body>
+</html>
